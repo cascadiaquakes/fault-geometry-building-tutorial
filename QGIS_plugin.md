@@ -10,7 +10,7 @@ There are 3 steps to this process:
 
 1. First is data preparation. This is pretty simple.
 
-2. Then, we'll georeference the cross-sections and digitize points on the faults in the cross-sections, so that we can see the fault geometries (in the cross-sections) in the QGIS map panel. We'll also be able to view the cross-section images with any other 3D geospatial data in three dimensions using the [Qgis2ThreeJS plugin][qgis2threejs], which will help a lot in understanding and quality-checking the fault geometries that we're making. 
+2. Then, we'll georeference the cross-sections and digitize points on the faults in the cross-sections, so that we can see the fault geometries (in the cross-sections) in the QGIS map panel. We'll also be able to view the cross-section images with any other 3D geospatial data in three dimensions using the [Styx3d plugin][styx3d], which will help a lot in understanding and quality-checking the fault geometries that we're making. 
 
 3. Finally, we'll draw contours based on the cross-section data and map patterns, and then mesh those to form fault surfaces.
 
@@ -44,15 +44,11 @@ I've made the georeferenced tif available here, for the sake of expediency:
 
 ### Plugin Installation
 
-You need to install 3 plugins. The easiest way is to download the latest .zip from the release page of the following repo:
+You need to install 3 plugins. This is most easily done through QGIS itself; go to the Plugins menu, then click 'Manage and Install Plugins...' and look for [Styx3D
+](https://plugins.qgis.org/plugins/Styx3D/), [CrossSectionDigitizer
+](https://plugins.qgis.org/plugins/cross_section_digitizer/#plugin-about), and 
+[Contours2Mesh](https://plugins.qgis.org/plugins/contours2mesh/).
 
-[QGIS2ThreeJS](https://github.com/cascadiaquakes/Qgis2threejs/releases/latest) (this version has capabilities to view cross-sections compared to the original plugin)
-
-[Cross-Section Digitizer](https://github.com/cascadiaquakes/cross_section_digitizer/releases/latest)
-
-[Contours2Mesh](https://github.com/cascadiaquakes/CFM-QGIS-contours2mesh/releases/latest)
-
-Then, open the 'Manage and Install Plugins...' window from the 'Plugins' menu, and click on 'Install from ZIP' on the left side, and install each.
 
 ### Loading the data
 
@@ -260,6 +256,6 @@ Staisch, L., Blakely, R., Kelsey, H., Styron, R., and Sherrod, B.,
 
 
 [staisch_2018]: https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2017TC004916
-[qgis2threejs]: aaa
-[qgis_georeferencer]: bbb
+[styx3d]: https://github.com/cascadiaquakes/Styx3D
+[qgis_georeferencer]: https://docs.qgis.org/3.44/en/docs/user_manual/managing_data_source/georeferencer.html
 [qgis_geol_map_symbols]: https://github.com/afrigeri/geologic-symbols-qgis
